@@ -1,0 +1,20 @@
+{
+  "study_60s_20261126.zip": {
+    "original_sha256": "8a72b87bc1c6eaad30df308e471e316783061a179c786686c911044aa45e81d6",
+    "public_sha256": "83a6394d8ff54be0f6b7e9071bff7fe3abab7807915010e5d80993d638a8f94d",
+    "metadata_file": "study_60s/run.json",
+    "omitted_field": "executable"
+  },
+  "all_study_20261127.zip": {
+    "original_sha256": "03ad0e9d900037e5234b0a1a67c5e129b66565daf82b57ae5d9a7ae2c0244654",
+    "public_sha256": "0b9d4cf8bda7d1b66b2af134e91369ecc18e59518a0876f0a73d053a94ec90a6",
+    "metadata_file": "all_study/run.json",
+    "omitted_field": "executable"
+  },
+  "repeat_results_20261128.zip": {
+    "original_sha256": "ff1590706b0b143e29f9bc529e4d681bbb99c320ad9a5d897132cd081345ac56",
+    "public_sha256": "c6e67f72c739bc32b30388af8b5eb1219916808eb65bdb13266d3e008be4596f",
+    "metadata_file": "repeat_results/run.json",
+    "omitted_field": "executable"
+  }
+}

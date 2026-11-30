@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite this repository and the companion review."
+title: "Reproducibility materials for The d-Minimal-Cut Problem in Multistate Flow Networks"
+type: software
+version: "1.1.1"
+authors:
+  - family-names: Forghani-elahabad
+    given-names: Majid
+    affiliation: Federal University of ABC
+keywords:
+  - d-minimal cuts
+  - multistate flow networks
+  - network reliability
+  - exact enumeration
+  - performance profiles

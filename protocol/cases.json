@@ -1,0 +1,2640 @@
+{
+  "all": {
+    "archive": "all_study_20261127.zip",
+    "archive_sha256": "03ad0e9d900037e5234b0a1a67c5e129b66565daf82b57ae5d9a7ae2c0244654",
+    "cases": [
+      {
+        "archived_cut_count": 1,
+        "archived_fastest_seconds": 0.04007640009513125,
+        "archived_leaders": [
+          "zhou2026",
+          "xu2026"
+        ],
+        "archived_runner_up_ratio": 1.1343583743005454,
+        "archived_worker_seconds": 0.6777557999885175,
+        "case": {
+          "case_id": "parallel-scale2",
+          "demand": 1,
+          "family": "structured",
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "directed": true,
+            "n": 2,
+            "s": 0,
+            "t": 1,
+            "w": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        "expected": [
+          [
+            1,
+            1,
+            "50adbb7239dd9133476fd6a55ee37aed76029a6df5739659ba21f10ff745ecb3"
+          ],
+          [
+            2,
+            8,
+            "f3bcef138f844e83213d9a103b7390be6a1bec6e5314920c165661e332add467"
+          ],
+          [
+            3,
+            36,
+            "dbabd989366650126f873aa3ef81ebd0ca71807ec1e67ede2dec0b2588f156b9"
+          ],
+          [
+            4,
+            112,
+            "13cb5a98a789950f4a882527e98d219d258eeb76827c8e30aceb8e5e9933c272"
+          ],
+          [
+            5,
+            266,
+            "4e212801e90b777bcb444b4397d4a290cba3813a45fe97e8b8e9bfc8b73593cb"
+          ],
+          [
+            6,
+            504,
+            "a56656ca0fb25c57a27e9e2358179619cfb95a0f81e782279c88ca07165aa781"
+          ],
+          [
+            7,
+            784,
+            "a1b7caa5783ee7a20c733895075bfc43af233fb952215f54b77efc75c8ca2ad7"
+          ],
+          [
+            8,
+            1016,
+            "0abdda3f33dbea64278181e62b75697b9042c9f2bcec3b25df6b552e8dcba9ea"
+          ],
+          [
+            9,
+            1107,
+            "b3181e6879505fc1c29bc79ab697a0c85bc3ffc0170e893104e774e4b8a4431b"
+          ],
+          [
+            10,
+            1016,
+            "90d1416a908b96cf41fc7b6ccd61a05692c263dbbbcbbfd0bc860a5c305853ec"
+          ],
+          [
+            11,
+            784,
+            "7fdf0aeaffbcd291dace166eb53c591387be2100b5db428743177bbb8b6e9894"
+          ],
+          [
+            12,
+            504,
+            "eca1ab901b9ad842e1d864888764d2608ace9760e9470497a3e004f701397975"
+          ],
+          [
+            13,
+            266,
+            "1ed9559a3f5ce600671bbf63083b168431ba408ff4da09ba75c5aed69e08caa7"
+          ],
+          [
+            14,
+            112,
+            "1a7c4d178a41bc07330bf150a0e323b956342c835f358cb47d58945958d2c07d"
+          ],
+          [
+            15,
+            36,
+            "2e2ba989a0baea564e970dc2f61b6019129c6e93f9ea3010ac2fec59ced268bd"
+          ],
+          [
+            16,
+            8,
+            "ceba0414a79eb4c2eb05248d5d575452ee4697a50a1bf032b66273fb5b6575a4"
+          ]
+        ],
+        "stratum": "close"
+      },
+      {
+        "archived_cut_count": 1,
+        "archived_fastest_seconds": 0.39968959998805076,
+        "archived_leaders": [
+          "xu2026",
+          "zhou2026"
+        ],
+        "archived_runner_up_ratio": 1.1662427542563263,
+        "archived_worker_seconds": 3.137529200001154,
+        "case": {
+          "case_id": "parallel-scale3",
+          "demand": 1,
+          "family": "structured",
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "directed": true,
+            "n": 2,
+            "s": 0,
+            "t": 1,
+            "w": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        },
+        "expected": [
+          [
+            1,
+            1,
+            "50adbb7239dd9133476fd6a55ee37aed76029a6df5739659ba21f10ff745ecb3"
+          ],
+          [
+            2,
+            8,
+            "f3bcef138f844e83213d9a103b7390be6a1bec6e5314920c165661e332add467"
+          ],
+          [
+            3,
+            36,
+            "dbabd989366650126f873aa3ef81ebd0ca71807ec1e67ede2dec0b2588f156b9"
+          ],
+          [
+            4,
+            120,
+            "e582349795f26e9b196021c3b6b3fbe38b79ec0d863d7cc2b3da348538d191c0"
+          ],
+          [
+            5,
+            322,
+            "d62cdfb014e00f5386b4f61897654e36c513820df8775303e7a151bd97c3b9c4"
+          ],
+          [
+            6,
+            728,
+            "47fb3cab42db6e747ed6a88aef71e5511e21b8f680b678ad125bcd16c96b980b"
+          ],
+          [
+            7,
+            1428,
+            "63dcf4c5e46051bd167895da96df5db7805956fa157c21d1547d2e91920f6af1"
+          ],
+          [
+            8,
+            2472,
+            "b7be365e4cf6b876c0c93b9dd1063ddd026a609d9e05328bcfc27d8f3480cc96"
+          ],
+          [
+            9,
+            3823,
+            "b2af25a0aed38b88b13ee3ab4651c93216df9dab0341ceb5b6708cc2ab13fb00"
+          ],
+          [
+            10,
+            5328,
+            "e0ec6adadd2d38b1caa933889f3d75151c2524cd95f13ccf576f07a1036f8598"
+          ],
+          [
+            11,
+            6728,
+            "1b3aba996105524a4c36a2196b4864cb630f3bdd616d11fef0ba45bfa0318fac"
+          ],
+          [
+            12,
+            7728,
+            "19ac8d0348822263c98f69e0d63fca03af8250d597e19a2b5e1d6b5eedb184bd"
+          ],
+          [
+            13,
+            8092,
+            "c5b82c7356e18d0d0722421ad0c18d7e6be063fef6c0fd59ab881698d7a89dc4"
+          ],
+          [
+            14,
+            7728,
+            "1d17b5ab8de204e7656b91e8c34a51250cadccfba07f3c1110ebca2b08309b44"
+          ],
+          [
+            15,
+            6728,
+            "ba91ad75d5d6ece2547f78d9abe41bade2c38a612e3845b95f01e78a9318b425"
+          ],
+          [
+            16,
+            5328,
+            "eef0c8dddf6de69c81e536a0ba625e98e1be2f7548c46097edb0bb5626e09e85"
+          ],
+          [
+            17,
+            3823,
+            "184bfd9e538f89beaee81d372fc67d8957656249c10965634aaa77435e152227"
+          ],
+          [
+            18,
+            2472,
+            "d73bba7f6042406f58d0fb3a89f274ce68481f3bf26f099db37a87f0047b756a"
+          ],
+          [
+            19,
+            1428,
+            "c411876decc3d022a98e6245066e9ebda2fb0d6ffee2586ce4bff8cd0d5f6176"
+          ],
+          [
+            20,
+            728,
+            "f2318917ccf743ec26bbaaebb25f8cc39836985c11851d2c9c6bd9fd628754e2"
+          ],
+          [
+            21,
+            322,
+            "8b16927e4347de7bb10694d49b1d72478dfc0cf997c09310366dc559ba5ba3b2"
+          ],
+          [
+            22,
+            120,
+            "7f0d025088a02c3a2d371563a2b736e478b879a2700ce566f4c4c435f26b4c6c"
+          ],
+          [
+            23,
+            36,
+            "f7264412830cc489cac4e9ba06cfe86f735347b427b54de048e8224dac7f506a"
+          ],
+          [
+            24,
+            8,
+            "51f854d184f36d64bcfa67a62d938c506bcd8ae687e7c36713b2fdfbb2a50df2"
+          ]
+        ],
+        "stratum": "close"
+      },
+      {
+        "archived_cut_count": 4,
+        "archived_fastest_seconds": 0.0003322000557091087,
+        "archived_leaders": [
+          "zhou2026",
+          "xu2026"
+        ],
+        "archived_runner_up_ratio": 3.975014514678815,
+        "archived_worker_seconds": 0.4192021999915596,
+        "case": {
+          "case_id": "niu-fig1",
+          "demand": 7,
+          "expected_count": 7,
+          "family": "published",
+          "network": {
+            "arcs": [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "directed": true,
+            "n": 4,
+            "s": 0,
+            "t": 3,
+            "w": [
+              5,
+              3,
+              2,
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        "expected": [
+          [
+            1,
+            4,
+            "40f2f84dad5edca11693b14f7034f2a152873d98852e207c84b9bbe3533dfc17"
+          ],
+          [
+            2,
+            10,
+            "0dec934c50478189d3c00933ca56428e36aaaa0da7efe3ef0e11bff8e1c76d6d"
+          ],
+          [
+            3,
+            18,
+            "8ff12827b7f50d4e5209bd7b2cefe6b3ce08ace64a87ab05667bd3736a61ad81"
+          ],
+          [
+            4,
+            20,
+            "ade243a9d0e7709f18fbcb85a5632010ed2325edb66c2870e6611153a4399597"
+          ],
+          [
+            5,
+            17,
+            "92c6ae91d7e40fc19b2a6d5a9a77928eaad293b4c928bb8ec0e6b064293549d5"
+          ],
+          [
+            6,
+            12,
+            "ec2d7e3f0423e52169225254115046f679d7d79b364be860a3aa74136be309fe"
+          ],
+          [
+            7,
+            7,
+            "b85f4aeecb96e28a42ec46483e58e1374d6377a4a2ca2453a81d9e8ef45ba00c"
+          ]
+        ],
+        "stratum": "short"
+      },
+      {
+        "archived_cut_count": 5,
+        "archived_fastest_seconds": 0.004236399981891736,
+        "archived_leaders": [
+          "zhou2026",
+          "niu2026"
+        ],
+        "archived_runner_up_ratio": 2.3557737808520165,
+        "archived_worker_seconds": 0.46724639998865314,
+        "case": {
+          "case_id": "tied disjoint cuts-scale3",
+          "demand": 1,
+          "family": "structured",
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "directed": true,
+            "n": 6,
+            "s": 0,
+            "t": 5,
+            "w": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        },
+        "expected": [
+          [
+            1,
+            5,
+            "f38140319f374c4b78a20f70b08c66e20ef422008a75d47138de13e9e75dcfff"
+          ],
+          [
+            2,
+            20,
+            "5a0033c494477a19483af8185ac554a393384eb6ccc3f7ea49bea3a0fa35b94a"
+          ],
+          [
+            3,
+            50,
+            "5980cb8ad1eb49c10147eccc5622cb0ce2521df503fa3ecdc54f1599d7ad6ab7"
+          ],
+          [
+            4,
+            100,
+            "02c2ef827a884c2075d7deecbce8ac97b0897667b18fc80fe35e0a337918f6a5"
+          ],
+          [
+            5,
+            155,
+            "a60be5eab6942d404b94616d7ce143b7b29e468d4f38bb66aee4e28384770b00"
+          ],
+          [
+            6,
+            200,
+            "198f6ea21445e1229ed18707d661ce6bbe9d1a621391dfaabed019f5ebf2ab97"
+          ],
+          [
+            7,
+            220,
+            "f1bf6cd8d44b645cc6b9f00ffbaaa82a91acdf018d014ac3c4964e5ec5d28072"
+          ],
+          [
+            8,
+            200,
+            "024446a93bcb1ec9d324a80432b42d109bbbe67ab9d010cea9ee40632b4cdb71"
+          ],
+          [
+            9,
+            155,
+            "ff4d70f4662230dc607d8ca26652246fab278a8f9994046931ff2245fca3f403"
+          ],
+          [
+            10,
+            100,
+            "4d51e98aa5ac59ff4546984889f1e3244dc7851a949e5fca8dd2cc99e61dbe7f"
+          ],
+          [
+            11,
+            50,
+            "8d667a6db3ec257073978825ebcf7c29bf773db93c7e533157350f0531e567cd"
+          ],
+          [
+            12,
+            20,
+            "32fc85a8c60c5027f74b8d23a15cd3234314af29bd215a05d721dc934942b2af"
+          ]
+        ],
+        "stratum": "short"
+      },
+      {
+        "archived_cut_count": 38,
+        "archived_fastest_seconds": 0.0013173999905120581,
+        "archived_leaders": [
+          "zhou2026",
+          "fm2016"
+        ],
+        "archived_runner_up_ratio": 3.730909370552009,
+        "archived_worker_seconds": 0.48659529999713413,
+        "case": {
+          "case_id": "r-12-sparse-cyclic-22-scale1",
+          "demand": 1,
+          "family": "random",
+          "network": {
+            "arcs": [
+              [
+                0,
+                11
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                10,
+                3
+              ],
+              [
+                11,
+                6
+              ]
+            ],
+            "directed": true,
+            "n": 12,
+            "s": 10,
+            "t": 5,
+            "w": [
+              3,
+              1,
+              1,
+              2,
+              2,
+              3,
+              1,
+              3,
+              3,
+              3,
+              1,
+              1,
+              1,
+              3,
+              2,
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        "expected": [
+          [
+            1,
+            38,
+            "5986096506328f4d5e744585c23db59a66bc450b309576848864d85aa6bbcbce"
+          ],
+          [
+            2,
+            42,
+            "b1ef2c42c7b45e9ae522baa59ac2b083e16b1de80fa69f558d6931eafa39228f"
+          ],
+          [
+            3,
+            24,
+            "cc8ca984050e152707e57f197b887c1b5b880400e16197091f382f54119db18c"
+          ]
+        ],
+        "stratum": "short"
+      },
+      {
+        "archived_cut_count": 10,
+        "archived_fastest_seconds": 0.009087800019187853,
+        "archived_leaders": [
+          "zhou2026",
+          "xu2026"
+        ],
+        "archived_runner_up_ratio": 2.623561245797021,
+        "archived_worker_seconds": 0.6033299999835435,
+        "case": {
+          "capacity_profile": "high",
+          "case_id": "sndlib-abilene-adjacent-high-d3",
+          "demand": 3,
+          "demand_percent_targets": [
+            25
+          ],
+          "family": "sndlib",
+          "maximum_flow": 11,
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                9,
+                10
+              ]
+            ],
+            "directed": false,
+            "n": 12,
+            "s": 1,
+            "t": 4,
+            "w": [
+              6,
+              5,
+              6,
+              7,
+              4,
+              4,
+              5,
+              4,
+              6,
+              5,
+              5,
+              6,
+              7,
+              7,
+              6
+            ]
+          },
+          "pair_rule": "adjacent",
+          "sink_label": "n05",
+          "source_label": "n02",
+          "topology": "abilene"
+        },
+        "expected": [
+          [
+            1,
+            10,
+            "69173fa48db9608f36fd179ae1d6e84a5045c447284f5b55091a0f509c41446a"
+          ],
+          [
+            2,
+            31,
+            "f491514f2b564063565ecc11b21174da52d6468c2414ed499aa986938d01ed19"
+          ],
+          [
+            3,
+            65,
+            "f2382fc7517a145152fe18502515b69eb0bad70883c8e74c94ca3ff1920d3343"
+          ],
+          [
+            4,
+            114,
+            "bf1838aa5eeb7ae51123096b28d57e54315d9e616ccc00d037ce7cd75f27deb4"
+          ],
+          [
+            5,
+            177,
+            "b27ae1a4fa0482d343c3fa319e93bca532a0635ccea3cb3e17c1a0767d5992d8"
+          ],
+          [
+            6,
+            241,
+            "788d66c88495ff459493da82474ccd3ec810c77c128b8426d0570a24ac9c2933"
+          ],
+          [
+            7,
+            232,
+            "9a5c61a1304dcc71c183024c8d407096882574ebdbc152525e74b74e16b3e855"
+          ],
+          [
+            8,
+            211,
+            "e3a3146e506dc33c739a209110ebf2cebab33ca26d7c85eafebff9c71928c6db"
+          ],
+          [
+            9,
+            177,
+            "d2bd5611bcf58c67bdbc13959654830382d08de839f87969d4ef858a494edd65"
+          ],
+          [
+            10,
+            128,
+            "8a70a0afca7e3b8e8cf3159e609bcf8310a4af0ee9360d160ffa271077d7894a"
+          ],
+          [
+            11,
+            65,
+            "a3ac4441c04743935c7cbaa2d5dc6cd6090e1871865d05b43b4ce69570b5eb0f"
+          ]
+        ],
+        "stratum": "short"
+      },
+      {
+        "archived_cut_count": 330,
+        "archived_fastest_seconds": 0.05264420001185499,
+        "archived_leaders": [
+          "zhou2026",
+          "fm2016"
+        ],
+        "archived_runner_up_ratio": 1.6344554566718594,
+        "archived_worker_seconds": 3.6516395999933593,
+        "case": {
+          "case_id": "overlapping cuts-scale1",
+          "demand": 1,
+          "family": "structured",
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                9,
+                13
+              ],
+              [
+                10,
+                11
+              ],
+              [
+                10,
+                14
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                12,
+                13
+              ],
+              [
+                13,
+                14
+              ],
+              [
+                14,
+                15
+              ]
+            ],
+            "directed": true,
+            "n": 16,
+            "s": 0,
+            "t": 15,
+            "w": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        "expected": [
+          [
+            1,
+            330,
+            "98d56aa0f9c53a43cb4cfac97d0d885f0ea3a2fecaeab92d3d73530109b8d00e"
+          ],
+          [
+            2,
+            160,
+            "d374e5ed6ab7a46b06e1c3b75471dce5247a4bc5a3b71914f4a8990f81995369"
+          ]
+        ],
+        "stratum": "slower"
+      },
+      {
+        "archived_cut_count": 35,
+        "archived_fastest_seconds": 0.027304200018988922,
+        "archived_leaders": [
+          "zhou2026",
+          "xu2026"
+        ],
+        "archived_runner_up_ratio": 7.994004578100043,
+        "archived_worker_seconds": 32.706167599972105,
+        "case": {
+          "case_id": "r-8-dense-dag-21-scale1",
+          "demand": 1,
+          "family": "random",
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                7,
+                6
+              ]
+            ],
+            "directed": true,
+            "n": 8,
+            "s": 2,
+            "t": 4,
+            "w": [
+              2,
+              2,
+              3,
+              2,
+              1,
+              2,
+              2,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              2,
+              1,
+              3,
+              1
+            ]
+          }
+        },
+        "expected": [
+          [
+            1,
+            35,
+            "88165766ae8786d1d84724abeb7c25c366dff75d8969a1ee06037e366f6697a0"
+          ],
+          [
+            2,
+            149,
+            "8ba5a0153a13d0939c60fc7b823ec39e4f67c46db239cf54f8801c6d607942b7"
+          ],
+          [
+            3,
+            275,
+            "cd638f41f90c8df75598e9ce9eba5c5f8f62255c59b9cadd7669a4bea096f87d"
+          ],
+          [
+            4,
+            268,
+            "37317e83901ba245de203389b60a586fb67cf761aa9f8eb31d3a90ac2eae8f59"
+          ],
+          [
+            5,
+            134,
+            "57d5b00e3d7cac68c7df24952acb5ecc084060477666001c7b2d25ae84e6184e"
+          ],
+          [
+            6,
+            23,
+            "22a0dd56ba51316ed856709408808ef01130df9629735d512e2e71d2eb73a41d"
+          ]
+        ],
+        "stratum": "slower"
+      }
+    ],
+    "methods": [
+      "zhou2026",
+      "niu2026",
+      "fm2016",
+      "xu2026"
+    ],
+    "timeout": 120.0
+  },
+  "fixed": {
+    "archive": "study_60s_20261126.zip",
+    "archive_sha256": "8a72b87bc1c6eaad30df308e471e316783061a179c786686c911044aa45e81d6",
+    "cases": [
+      {
+        "archived_cut_count": 24,
+        "archived_fastest_seconds": 0.18766710000636522,
+        "archived_leaders": [
+          "jly",
+          "kozyra2022"
+        ],
+        "archived_runner_up_ratio": 1.0007465347122428,
+        "archived_worker_seconds": 3.1137897000153316,
+        "case": {
+          "capacity_profile": "high",
+          "case_id": "r-n8-dense-cyclic-high-r08-d6",
+          "demand": 6,
+          "demand_percent_targets": [
+            25
+          ],
+          "density": "dense",
+          "family": "random",
+          "maximum_flow": 21,
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                6,
+                4
+              ]
+            ],
+            "directed": true,
+            "n": 8,
+            "s": 5,
+            "t": 7,
+            "w": [
+              7,
+              4,
+              7,
+              5,
+              4,
+              6,
+              4,
+              6,
+              7,
+              4,
+              7,
+              4,
+              7,
+              5,
+              7,
+              7,
+              7,
+              5,
+              4,
+              6
+            ]
+          },
+          "node_count": 8,
+          "replication": 8,
+          "shape": "cyclic"
+        },
+        "expected": [
+          [
+            6,
+            6543,
+            "fe4b6ae604690e8a1ada24c41fd4cefcd6b6e108eb757a83e36518252b41287c"
+          ]
+        ],
+        "stratum": "close"
+      },
+      {
+        "archived_cut_count": 32,
+        "archived_fastest_seconds": 0.07642789999954402,
+        "archived_leaders": [
+          "xu2026",
+          "jly"
+        ],
+        "archived_runner_up_ratio": 1.0007680440763351,
+        "archived_worker_seconds": 1.500891399977263,
+        "case": {
+          "capacity_profile": "high",
+          "case_id": "r-n8-dense-cyclic-high-r09-d4",
+          "demand": 4,
+          "demand_percent_targets": [
+            25
+          ],
+          "density": "dense",
+          "family": "random",
+          "maximum_flow": 14,
+          "network": {
+            "arcs": [
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                7,
+                6
+              ]
+            ],
+            "directed": true,
+            "n": 8,
+            "s": 5,
+            "t": 3,
+            "w": [
+              5,
+              4,
+              4,
+              8,
+              8,
+              8,
+              6,
+              8,
+              5,
+              6,
+              8,
+              4,
+              6,
+              4,
+              4,
+              6,
+              5,
+              7,
+              4,
+              6
+            ]
+          },
+          "node_count": 8,
+          "replication": 9,
+          "shape": "cyclic"
+        },
+        "expected": [
+          [
+            4,
+            2298,
+            "3f4eb099767c3008bfde8797f3f2c36a9c66f7804e35a7afc21c288dd5bba3ad"
+          ]
+        ],
+        "stratum": "close"
+      },
+      {
+        "archived_cut_count": 32,
+        "archived_fastest_seconds": 0.1676716999936616,
+        "archived_leaders": [
+          "xu2026",
+          "jly"
+        ],
+        "archived_runner_up_ratio": 1.0012435014464038,
+        "archived_worker_seconds": 2.5737281999900006,
+        "case": {
+          "capacity_profile": "high",
+          "case_id": "r-n8-dense-cyclic-high-r10-d5",
+          "demand": 5,
+          "demand_percent_targets": [
+            25
+          ],
+          "density": "dense",
+          "family": "random",
+          "maximum_flow": 19,
+          "network": {
+            "arcs": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "directed": true,
+            "n": 8,
+            "s": 4,
+            "t": 0,
+            "w": [
+              7,
+              8,
+              5,
+              4,
+              8,
+              7,
+              8,
+              6,
+              6,
+              5,
+              8,
+              5,
+              5,
+              6,
+              6,
+              4,
+              7,
+              5,
+              5,
+              8
+            ]
+          },
+          "node_count": 8,
+          "replication": 10,
+          "shape": "cyclic"
+        },
+        "expected": [
+          [
+            5,
+            5063,
+            "db069d632beb74b6a2a3cea95bf751c48674947738b2ebce272ed565e35f1e45"
+          ]
+        ],
+        "stratum": "close"
+      },
+      {
+        "archived_cut_count": 36,
+        "archived_fastest_seconds": 0.029889400000683963,
+        "archived_leaders": [
+          "xu2026",
+          "jly"
+        ],
+        "archived_runner_up_ratio": 1.0015624265391039,
+        "archived_worker_seconds": 0.9669225999969058,
+        "case": {
+          "capacity_profile": "high",
+          "case_id": "r-n12-sparse-cyclic-high-r10-d5",
+          "demand": 5,
+          "demand_percent_targets": [
+            50
+          ],
+          "density": "sparse",
+          "family": "random",
+          "maximum_flow": 10,
+          "network": {
+            "arcs": [
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                7
+              ]
+            ],
+            "directed": true,
+            "n": 12,
+            "s": 11,
+            "t": 0,
+            "w": [
+              5,
+              6,
+              4,
+              4,
+              6,
+              8,
+              8,
+              8,
+              8,
+              8,
+              7,
+              7,
+              5,
+              4,
+              4,
+              5,
+              8,
+              8
+            ]
+          },
+          "node_count": 12,
+          "replication": 10,
+          "shape": "cyclic"
+        },
+        "expected": [
+          [
+            5,
+            1006,
+            "3f471cf48c7757cf42cfc4d02313c3ff6f01ec249c415f2b2a411416296b68d3"
+          ]
+        ],
+        "stratum": "close"
+      },
+      {
+        "archived_cut_count": 4,
+        "archived_fastest_seconds": 0.000559899999643676,
+        "archived_leaders": [
+          "xu2026",
+          "kozyra2022"
+        ],
+        "archived_runner_up_ratio": 1.089837479355656,
+        "archived_worker_seconds": 0.6038585000060266,
+        "case": {
+          "case_id": "xu26-fig1-d10",
+          "demand": 10,
+          "expected_count": 26,
+          "family": "published",
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "directed": true,
+            "n": 4,
+            "s": 0,
+            "t": 3,
+            "w": [
+              5,
+              4,
+              3,
+              2,
+              5,
+              4
+            ]
+          },
+          "reference": "10.1016/j.ress.2025.111707, Figure 1 Table 6"
+        },
+        "expected": [
+          [
+            10,
+            26,
+            "fd036eece34f24456808b44a764bf4a648b1b511df63257d8dede11594fa7337"
+          ]
+        ],
+        "stratum": "short"
+      },
+      {
+        "archived_cut_count": 5,
+        "archived_fastest_seconds": 0.0015667000116081908,
+        "archived_leaders": [
+          "nx2020",
+          "ngl2017"
+        ],
+        "archived_runner_up_ratio": 1.1928895034826559,
+        "archived_worker_seconds": 0.6191981000010855,
+        "case": {
+          "case_id": "series-parallel-d12",
+          "demand": 12,
+          "demand_percent_targets": [
+            75
+          ],
+          "family": "structured",
+          "maximum_flow": 16,
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "directed": true,
+            "n": 6,
+            "s": 0,
+            "t": 5,
+            "w": [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ]
+          },
+          "structure": "tied disjoint cuts"
+        },
+        "expected": [
+          [
+            12,
+            260,
+            "f9ad1c47eacdb1a67d6a851307ba3e60e36ba314ae6de03b5beb7e088920c0de"
+          ]
+        ],
+        "stratum": "short"
+      },
+      {
+        "archived_cut_count": 17,
+        "archived_fastest_seconds": 0.00037900000461377203,
+        "archived_leaders": [
+          "jly",
+          "xu2026"
+        ],
+        "archived_runner_up_ratio": 2.066754587366434,
+        "archived_worker_seconds": 1.4187834999902407,
+        "case": {
+          "capacity_profile": "low",
+          "case_id": "r-n16-sparse-cyclic-low-r02-d1",
+          "demand": 1,
+          "demand_percent_targets": [
+            25,
+            50,
+            75
+          ],
+          "density": "sparse",
+          "family": "random",
+          "maximum_flow": 1,
+          "network": {
+            "arcs": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                12
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                1,
+                13
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                9,
+                13
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                13,
+                8
+              ],
+              [
+                13,
+                14
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                15,
+                14
+              ]
+            ],
+            "directed": true,
+            "n": 16,
+            "s": 15,
+            "t": 10,
+            "w": [
+              1,
+              3,
+              2,
+              3,
+              3,
+              1,
+              2,
+              2,
+              3,
+              3,
+              3,
+              1,
+              1,
+              2,
+              1,
+              2,
+              3,
+              1,
+              1,
+              3,
+              1,
+              3,
+              3,
+              3
+            ]
+          },
+          "node_count": 16,
+          "replication": 2,
+          "shape": "cyclic"
+        },
+        "expected": [
+          [
+            1,
+            17,
+            "900ccdb1e7f0edd4282c37b1e341c21993635d4eda8d9ae0d7f27665ef15ad9a"
+          ]
+        ],
+        "stratum": "short"
+      },
+      {
+        "archived_cut_count": 10,
+        "archived_fastest_seconds": 0.0008046999864745885,
+        "archived_leaders": [
+          "jly",
+          "xu2026"
+        ],
+        "archived_runner_up_ratio": 1.4652665832431593,
+        "archived_worker_seconds": 0.6571365999989212,
+        "case": {
+          "capacity_profile": "high",
+          "case_id": "sndlib-abilene-adjacent-high-d3",
+          "demand": 3,
+          "demand_percent_targets": [
+            25
+          ],
+          "family": "sndlib",
+          "maximum_flow": 11,
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                9,
+                10
+              ]
+            ],
+            "directed": false,
+            "n": 12,
+            "s": 1,
+            "t": 4,
+            "w": [
+              6,
+              5,
+              6,
+              7,
+              4,
+              4,
+              5,
+              4,
+              6,
+              5,
+              5,
+              6,
+              7,
+              7,
+              6
+            ]
+          },
+          "pair_rule": "adjacent",
+          "sink_label": "n05",
+          "source_label": "n02",
+          "topology": "abilene"
+        },
+        "expected": [
+          [
+            3,
+            65,
+            "f2382fc7517a145152fe18502515b69eb0bad70883c8e74c94ca3ff1920d3343"
+          ]
+        ],
+        "stratum": "short"
+      },
+      {
+        "archived_cut_count": 177,
+        "archived_fastest_seconds": 3.7622979000007035,
+        "archived_leaders": [
+          "fm2016",
+          "ngl2017"
+        ],
+        "archived_runner_up_ratio": 1.0240748081131164,
+        "archived_worker_seconds": 38.71091829999932,
+        "case": {
+          "capacity_profile": "high",
+          "case_id": "r-n12-dense-dag-high-r06-d4",
+          "demand": 4,
+          "demand_percent_targets": [
+            25
+          ],
+          "density": "dense",
+          "family": "random",
+          "maximum_flow": 15,
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                11
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "directed": true,
+            "n": 12,
+            "s": 5,
+            "t": 7,
+            "w": [
+              7,
+              4,
+              8,
+              4,
+              4,
+              4,
+              7,
+              7,
+              4,
+              7,
+              4,
+              6,
+              4,
+              5,
+              8,
+              7,
+              5,
+              6,
+              6,
+              4,
+              8,
+              5,
+              6,
+              6,
+              4,
+              4,
+              8,
+              7,
+              7,
+              5
+            ]
+          },
+          "node_count": 12,
+          "replication": 6,
+          "shape": "dag"
+        },
+        "expected": [
+          [
+            4,
+            33506,
+            "ab15b3032237ddb985b8969846d59b5ba5691aa893ebc14f446370ccda7b1711"
+          ]
+        ],
+        "stratum": "slower"
+      },
+      {
+        "archived_cut_count": 49,
+        "archived_fastest_seconds": 3.4808288000058383,
+        "archived_leaders": [
+          "kozyra2022",
+          "jly"
+        ],
+        "archived_runner_up_ratio": 1.0233326901872013,
+        "archived_worker_seconds": 36.36358330001531,
+        "case": {
+          "capacity_profile": "high",
+          "case_id": "r-n8-dense-dag-high-r04-d7",
+          "demand": 7,
+          "demand_percent_targets": [
+            25
+          ],
+          "density": "dense",
+          "family": "random",
+          "maximum_flow": 27,
+          "network": {
+            "arcs": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                7,
+                5
+              ]
+            ],
+            "directed": true,
+            "n": 8,
+            "s": 3,
+            "t": 5,
+            "w": [
+              6,
+              4,
+              8,
+              4,
+              5,
+              6,
+              5,
+              7,
+              7,
+              8,
+              8,
+              6,
+              6,
+              8,
+              6,
+              6,
+              6,
+              7,
+              6,
+              7
+            ]
+          },
+          "node_count": 8,
+          "replication": 4,
+          "shape": "dag"
+        },
+        "expected": [
+          [
+            7,
+            66915,
+            "d796698de6015e59db221abaae05cf1bed78f72012c6c64faed58c8415276b7a"
+          ]
+        ],
+        "stratum": "slower"
+      }
+    ],
+    "methods": [
+      "jly",
+      "fm2016",
+      "ngl2017",
+      "nx2020",
+      "kozyra2022",
+      "xu2026"
+    ],
+    "timeout": 60.0
+  }
+}

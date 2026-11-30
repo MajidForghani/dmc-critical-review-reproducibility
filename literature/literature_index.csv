@@ -1,0 +1,81 @@
+﻿reference_number,bibliography_key,title,year,doi,role_in_review,core_assessment_basis,assessment_note
+1,doulliez,Transportation networks with random arc capacities,1972,,Supporting reference,,
+2,xue,On multistate system analysis,1985,,Supporting reference,,
+3,aven,Reliability evaluation of multistate systems with multistate components,1985,,Supporting reference,,
+4,jane,Reliability evaluation of a limited-flow network in terms of minimal cutsets,1993,10.1109/24.257817,Core algorithm,Full text,Technical synthesis
+5,linmp,Reliability evaluation of a capacitated-flow network in terms of minimal pathsets,1995,10.1002/net.3230250306,Supporting reference,,
+6,mpyeh15,A novel node-based sequential implicit enumeration method for finding all d-MPs in a multistate flow network,"2015, volume = 297, pages = 283--292",10.1016/j.ins.2014.11.007,Supporting reference,,
+7,mpfb17,Finding all the lower boundary points in a multistate two-terminal network,"2017, volume = 66, number = 3, pages = 677--688",10.1109/TR.2017.2712661,Supporting reference,,
+8,mpniu20,Finding all multi-state minimal paths of a multi-state flow network via feasible circulations,"2020, volume = 204, pages = 107188",10.1016/j.ress.2020.107188,Supporting reference,,
+9,mpff23,Usage of task and data parallelism for finding the lower boundary vectors in a stochastic-flow network,"2023, volume = 238, pages = 109417",10.1016/j.ress.2023.109417,Supporting reference,,
+10,mpkoz24,A parallel algorithm for reliability assessment of multi-state flow networks based on simultaneous finding of all multi-state minimal paths and performing state space decomposition,"2024, volume = 251, pages = 110376",10.1016/j.ress.2024.110376,Supporting reference,,
+11,mpbai15,Search for all d-MPs for all d levels in multistate two-terminal networks,"2015, volume = 142, pages = 300--309",10.1016/j.ress.2015.04.013,Supporting reference,,
+12,mpbai21,Searching for d-MPs for all level d in multistate two-terminal networks without duplicates,"2021, volume = 70, number = 1, pages = 319--330",10.1109/TR.2020.3004971,Supporting reference,,
+13,mpyeh24,A new hybrid inequality BAT for comprehensive all-level d-MP identification using minimal paths in multistate flow network reliability analysis,"2024, volume = 244, pages = 109876",10.1016/j.ress.2023.109876,Supporting reference,,
+14,mpfk19,Reliability evaluation of a stochastic-flow network in terms of minimal paths with budget constraint,"2019, volume = 51, number = 5, pages = 547--558",10.1080/24725854.2018.1504358,Supporting reference,,
+15,lin01,On reliability evaluation of a stochastic-flow network in terms of minimal cuts,2001,10.1080/10170660109509457,Core algorithm,Full text,Technical synthesis
+16,yeh01,A simple approach to search for all d-MCs of a limited-flow network,2001,10.1016/S0951-8320(00)00070-3,Core algorithm,Full text,Technical synthesis
+17,yeh02,A new approach to the d-MC problem,2002,10.1016/S0951-8320(02)00038-8,Core algorithm,Full text,Technical synthesis
+18,yeh02cor,Search for all d-Mincuts of a limited-flow network,2002,10.1016/S0305-0548(01)00062-4,Core algorithm,Full text,Technical synthesis
+19,yan,Improving efficiency of solving d-MC problem in stochastic-flow network,2007,10.1016/j.ress.2005.11.006,Core algorithm,Full text,Technical synthesis
+20,yeh08,A fast algorithm for searching all multi-state minimal cuts,2008,10.1109/TR.2008.2006293,Core algorithm,Full text,Technical synthesis
+21,fm14,A new efficient approach to search for all multi-state minimal cuts,2014,10.1109/TR.2014.2299673,Core algorithm,Full text,Technical synthesis
+22,ybh,A new cut-based algorithm for the multi-state flow network reliability problem,2015,10.1016/j.ress.2014.11.010,Core algorithm,Full text,Technical synthesis
+23,fm16,An improved algorithm for finding all upper boundary points in a stochastic-flow network,2016,10.1016/j.apm.2015.10.004,Core algorithm,Full text,Technical synthesis
+24,niu17,A new efficient algorithm for finding all d-minimal cuts in multi-state networks,2017,10.1016/j.ress.2017.05.032,Core algorithm,Full text,Technical synthesis
+25,niu20,A new solution algorithm for the multistate minimal cut problem,2020,10.1109/TR.2019.2935630,Core algorithm,Full text,Technical synthesis
+26,yeh20,A new method for verifying d-MC candidates,2020,10.1016/j.ress.2020.107202,Core algorithm,Full text,Technical synthesis
+27,koz22,An innovative and very efficient algorithm for searching all multistate minimal cuts without duplicates,2022,10.1109/TR.2021.3075577,Core algorithm,Full text,Technical synthesis
+28,xu26,Improved algorithm for d-minimal cuts in reliability evaluation of multi-state flow networks,2026,10.1016/j.ress.2025.111707,Core algorithm,Full text,Technical synthesis
+29,hao,A novel multistate minimal cut vectors problem and its algorithm,2019,10.1109/TR.2018.2867103,Core algorithm,Full text,Technical synthesis
+30,niuep,Expected performance evaluation and optimization of a multi-distribution multi-state logistics network based on network reliability,2024,10.1016/j.ress.2024.110321,Model extension,,
+31,niusub,A novel subtraction-based algorithm for finding d-MCs for all possible d,2026,10.1109/TR.2026.3660783,Core algorithm,Full text,Technical synthesis
+32,zhouadd,A new addition-based algorithm for searching (d-1)-MCs for all levels $R_d$,2026,10.1109/TR.2026.3755238,Core algorithm,Full text,Accepted author manuscript
+33,lin02,Using minimal cuts to evaluate the system reliability of a stochastic-flow network with failures at nodes and arcs,2002,10.1016/S0951-8320(01)00110-7,Model extension,,
+34,yehcost,Multistate network reliability evaluation under the maintenance cost constraint,2004,10.1016/S0925-5273(03)00180-4,Model extension,,
+35,zhang,An algorithm to search for multi-state minimal cuts in multi-state flow networks containing state heterogeneous components,2025,10.1016/j.ress.2024.110774,Model extension,,
+36,niures,A new MC-based method for the resource-constrained multi-distribution multi-state flow network reliability optimization problem,2026,10.1016/j.ress.2025.111499,Model extension,,
+37,fkcost18,"A simple improved algorithm for (D,C)-MC problem",2018,,Supporting reference,,
+38,fkcost,Assessing reliability of multistate flow networks under cost constraint in terms of minimal cuts,2019,10.1142/S0218539319500256,Model extension,,
+39,li12,Edge merging algorithm for enumerating d-mincuts of multi-state network,2012,10.3969/j.issn.1001-506x.2012.05.31,Core algorithm,Limited assessment,Available scan did not support full technical assessment
+40,ahuja,"Network Flows: Theory, Algorithms, and Applications",1993,,Supporting reference,,
+41,salehi,A note on a simple approach to search for all d-MCs of a limited-flow network,2009,10.1016/j.ress.2009.05.016,Core algorithm,Bibliographic record and abstract,Technical correction cited from author and publisher record
+42,hu25,A novel algorithm for all minimal cut vectors without duplicates in two-terminal multistate networks,2025,10.1109/ISSSR65654.2025.00058,Core algorithm,Full text,Technical synthesis
+43,mans,A comparative study of different approaches for finding the upper boundary points in stochastic-flow networks,2014,10.4018/IJEIS.2014070102,Supporting reference,,
+44,yehnode,A simple MC-based algorithm for evaluating reliability of stochastic-flow network with unreliable nodes,2004,10.1016/j.ress.2003.08.007,Model extension,,
+45,sharma,Reliability assessment and analysis of multi state flow networks based on minimal cutsets,2025,10.1007/s41870-025-02601-1,Model extension,,
+46,kozlimits23,"The usefulness of (d,b)-MCs and (d,b)-MPs in network reliability evaluation under delivery or maintenance cost constraints",2023,10.1016/j.ress.2023.109175,Model extension,,
+47,lin06b,Evaluate the performance of a stochastic-flow network with cost attribute in terms of minimal cuts,2006,10.1016/j.ress.2005.03.018,Model extension,,
+48,linbudget06,Unreliability evaluation for a limited-flow network with failed nodes subject to the budget constraint,2006,10.1016/j.camwa.2005.06.012,Model extension,,
+49,fm11,Finding all the upper boundary points of a stochastic-flow network with budget constraints,2011,,Model extension,,
+50,kn21,System reliability evaluation using budget constrained real d-MC search,2021,10.1016/j.comcom.2021.02.004,Model extension,,
+51,koz23,An efficient algorithm for the reliability evaluation of multistate flow networks under budget constraints,2023,10.1080/24725854.2022.2147607,Model extension,,
+52,chang21,Reliability and maintenance models for a time-related multi-state flow network via d-MC approach,2021,10.1016/j.ress.2021.107962,Model extension,,
+53,niurest,A reliability index to measure multi-state flow network considering capacity restoration level and maintenance cost,2024,10.1016/j.ress.2024.110209,Model extension,,
+54,lintwo03,Using minimal cuts to study the system capacity for a stochastic-flow network in two-commodity case,2003,10.1016/S0305-0548(02)00094-1,Model extension,,
+55,lin06a,"A simple algorithm to generate all (d,B)-MCs of a multicommodity stochastic-flow network",2006,10.1016/j.ress.2005.09.006,Model extension,,
+56,lin07a,Generate upper boundary vectors meeting the demand and budget for a p-commodity network with unreliable nodes,2007,10.1016/j.ejor.2006.09.082,Model extension,,
+57,lin07b,System reliability of a limited-flow network in multicommodity case,2007,10.1109/TR.2006.884593,Model extension,,
+58,lin07c,"An algorithm to generate all upper boundary points for (d,B) in terms of minimal cuts",2007,10.1016/j.camwa.2006.05.025,Model extension,,
+59,linbudget07,Reliability of a flow network subject to budget constraints,2007,10.1109/TR.2006.884594,Model extension,,
+60,niudis,Evaluating the reliability of a stochastic distribution network in terms of minimal cuts,2017,10.1016/j.tre.2017.01.008,Model extension,,
+61,yehie08,A greedy branch-and-bound inclusion-exclusion algorithm for calculating the exact multi-state network reliability,2008,10.1109/TR.2008.916871,Supporting reference,,
+62,yehsdp,An improved sum-of-disjoint-products technique for symbolic multi-state flow network reliability,2015,,Supporting reference,,
+63,dattasdp17,Sum of disjoint product approach for reliability evaluation of stochastic flow networks,2017,10.1007/s13198-017-0657-x,Supporting reference,,
+64,bai21,An improved method for reliability evaluation of two-terminal multistate networks based on state space decomposition,2021,10.1109/TR.2020.2988987,Supporting reference,,
+65,huang22,A multi-state network to evaluate network reliability with maximal and minimal capacity vectors by using recursive sum of disjoint products,2022,10.1016/j.eswa.2021.116421,Supporting reference,,
+66,huangcut20,A novel minimal cut-based algorithm to find all minimal capacity vectors for multi-state flow networks,2020,10.1016/j.ejor.2019.10.030,Supporting reference,,
+67,datta16,Reliability estimation of stochastic flow networks using pre-ordered minimal cuts,2016,10.1109/MicroCom.2016.7522572,Supporting reference,,
+68,baiorder15,Ordering heuristics for reliability evaluation of multistate networks,2015,10.1109/TR.2015.2430491,Supporting reference,,
+69,zhangorder25,An ordering heuristic for reliability evaluation of multistate networks,2025,10.1109/ISSSR65654.2025.00069,Supporting reference,,
+70,huanginterval19,Reliability evaluation for a stochastic flow network based on upper and lower boundary vectors,2019,10.3390/math7111115,Supporting reference,,
+71,cg24,A novel sum-of-disjoint-products technique for reliability evaluation of multistate consumer electronics communication flow network,2024,10.1109/TCE.2024.3377238,Supporting reference,,
+72,fkapprox,An approximate approach for reliability evaluation of a multistate flow network in terms of minimal cuts,2019,10.1016/j.jocs.2019.04.002,Supporting reference,,
+73,janelaih10,A dynamic bounding algorithm for approximating multi-state two-terminal reliability,2010,10.1016/j.ejor.2010.01.033,Supporting reference,,
+74,chang22,MC-based simulation approach for two-terminal multi-state network reliability evaluation without knowing d-MCs,2022,10.1016/j.ress.2022.108289,Supporting reference,,
+75,chang24,MC-reduction simulation approach with heuristic rules for reliability estimation in a multi-state flow network,2024,10.1016/j.simpat.2023.102865,Supporting reference,,
+76,kozsim,A simulation approach with heuristic rules for reliability estimation of two-terminal multi-state networks based on minimal cuts and parallel computations,2025,10.1016/j.simpat.2025.103095,Supporting reference,,
+77,changall,Simulation-based system reliability estimation of a multi-state flow network for all possible demand levels,2024,10.1007/s10479-024-06141-y,Supporting reference,,
+78,yehdirect,Novel direct algorithm for computing simultaneous all-level reliability of multistate flow networks,2022,10.1016/j.ress.2022.108623,Supporting reference,,
+79,sndlib,SNDlib 1.0---Survivable Network Design Library,2010,10.1002/net.20371,Supporting reference,,
+80,dolan,Benchmarking optimization software with performance profiles,2002,10.1007/s101070100263,Supporting reference,,

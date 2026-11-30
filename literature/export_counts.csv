@@ -1,0 +1,23 @@
+search_date,database,export_file,rows
+2026-11-19,IEEE Xplore,IEEE_SearchA_d-MC_2026-11-19.csv,7
+2026-11-19,IEEE Xplore,IEEE_SearchB_d-MC_2026-11-19.csv,2
+2026-11-19,Scopus,Scopus_SearchA_d-MC_2026-11-19.csv,33
+2026-11-19,Scopus,Scopus_SearchB_d-MC_2026-11-19.csv,19
+2026-11-19,Web of Science Core Collection,WoS_SearchA_d-MC_Page_1_2026-11-19.xls,50
+2026-11-19,Web of Science Core Collection,WoS_SearchA_d-MC_Page_2_2026-11-19.xls,50
+2026-11-19,Web of Science Core Collection,WoS_SearchA_d-MC_Page_3_2026-11-19.xls,25
+2026-11-19,Web of Science Core Collection,WoS_SearchB_d-MC_Page_1_2026-11-19.xls,50
+2026-11-19,Web of Science Core Collection,WoS_SearchB_d-MC_Page_2_2026-11-19.xls,46
+2026-11-27,IEEE Xplore,IEEE_Search_B_d-MC_2026-11-27.csv,78
+2026-11-27,IEEE Xplore,IEEE_Search_L_d-MC_2026-11-27.csv,3
+2026-11-27,IEEE Xplore,IEEE_Search_M1_d-MC_2026-11-27.csv,16
+2026-11-27,IEEE Xplore,IEEE_Search_M2_d-MC_2026-11-27.csv,26
+2026-11-27,Scopus,Scopus_Search_B_d-MC_2026-11-27.csv,345
+2026-11-27,Scopus,Scopus_Search_L_d-MC_2026-11-27.csv,11
+2026-11-27,Scopus,Scopus_Search_M_d-MC_2026-11-27.csv,139
+2026-11-27,Web of Science Core Collection,WoS_Search_B_d-MC_1-100_2026-11-27.xls,100
+2026-11-27,Web of Science Core Collection,WoS_Search_B_d-MC_101-200_2026-11-27.xls,100
+2026-11-27,Web of Science Core Collection,WoS_Search_B_d-MC_201-316_2026-11-27.xls,116
+2026-11-27,Web of Science Core Collection,WoS_Search_L_d-MC_2026-11-27.xls,23
+2026-11-27,Web of Science Core Collection,WoS_Search_M_d-MC_1-100_2026-11-27.xls,100
+2026-11-27,Web of Science Core Collection,WoS_Search_M_d-MC_101-138_2026-11-27.xls,38
