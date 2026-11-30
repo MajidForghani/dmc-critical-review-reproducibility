@@ -1,0 +1,7 @@
+# Preserve the bytes of the audited source files and input manifests.
+*.py text eol=lf
+protocol/cases.json text eol=lf
+*.jsonl -text
+*.csv -text
+*.pdf binary
+*.zip binary
